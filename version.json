@@ -1,7 +1,7 @@
 {
-  "version": "1.10.13",
+  "version": "1.11.0",
   "minecraft": "1.21.11",
-  "url": "https://github.com/tyraysrewart2008-oss/DonoAlert/raw/main/DonoAlert-1.10.13.jar",
-  "sha256": "83577a15dee6f47c70b2f7c4252234d297fd927dea90cd0a543679705a6ccd93",
-  "changes": "Auf GitHub stehen keine Spielernamen mehr."
+  "url": "https://github.com/tyraysrewart2008-oss/DonoAlert/raw/main/DonoAlert-1.11.0.jar",
+  "sha256": "7b9a5c018eea378e1fa0e4c5f6d2625ef427192673a885d6ab35ad171c1b4fd2",
+  "changes": "Neuer Tab \"Look\": verschiedene Menü-Farben, eigene Farbe und Liquid-Glass-Look."
 }
