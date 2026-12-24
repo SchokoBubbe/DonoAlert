@@ -1,7 +1,7 @@
 {
-  "version": "1.12.0",
+  "version": "1.12.1",
   "minecraft": "1.21.11",
-  "url": "https://github.com/tyraysrewart2008-oss/DonoAlert/raw/main/DonoAlert-1.12.0.jar",
-  "sha256": "4ada3628c2e82519f32b0edd15202350671ba2597b8de24a5644e5b95812e58e",
-  "changes": "Neuer Look-Tab (fertige Looks, eigene Farben, Vorschau, Liquid Glass). Tabs oben kann man jetzt verschieben."
+  "url": "https://github.com/tyraysrewart2008-oss/DonoAlert/raw/main/DonoAlert-1.12.1.jar",
+  "sha256": "b968d478f8e40be92555b6e45fe19a75160fd57610469d8ae1754ddf4c8f2770",
+  "changes": "Look kann jetzt zurückgesetzt werden."
 }
