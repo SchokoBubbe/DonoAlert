@@ -1,7 +1,7 @@
 {
-  "version": "1.12.1",
+  "version": "1.13.0",
   "minecraft": "1.21.11",
-  "url": "https://github.com/tyraysrewart2008-oss/DonoAlert/raw/main/DonoAlert-1.12.1.jar",
-  "sha256": "b968d478f8e40be92555b6e45fe19a75160fd57610469d8ae1754ddf4c8f2770",
-  "changes": "Look kann jetzt zurückgesetzt werden."
+  "url": "https://github.com/tyraysrewart2008-oss/DonoAlert/raw/main/DonoAlert-1.13.0.jar",
+  "sha256": "26da65cd46441ccc38bd0927438330b972ba07813eb69aec6a394d18fdd7b1f3",
+  "changes": "Top-Liste als Bild oder Text speichern. 5 neue Animationen: Creeper, TNT-Kette, Diamantenregen, Neon-Schild, Pokal."
 }
