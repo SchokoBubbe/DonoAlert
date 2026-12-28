@@ -1,7 +1,7 @@
 {
-  "version": "1.16.0",
+  "version": "1.16.1",
   "minecraft": "1.21.11",
-  "url": "https://github.com/tyraysrewart2008-oss/DonoAlert/raw/main/SchokoMod-1.16.0.jar",
-  "sha256": "bc203a10d5ada49bd1a020d2e7760fcc035b471ed45b317736d2822c5a574c06",
-  "changes": "Die Mod heißt jetzt Schoko-Mod (Schoko-Styles + Dono-Mod in einer Datei)."
+  "url": "https://github.com/tyraysrewart2008-oss/DonoAlert/raw/main/SchokoMod-1.16.1.jar",
+  "sha256": "447fac6d9653c0580f8eddb9f847cb0422bd5704f952991e034b4cd1897b2b6f",
+  "changes": "Der SchokoBube-Knopf oben links (Pause- und Titelmenü) öffnet jetzt das Schoko-Mod-Menü."
 }

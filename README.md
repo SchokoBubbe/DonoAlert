@@ -5,7 +5,7 @@ Die Mod von SchokoBubbe für Minecraft **1.21.11 (Fabric)**. Zwei Mods stecken i
 - **Schoko-Styles**: Styles für Schwerter, Gaps, Crystals, Feuer, Blöcke und Items, ohne Texture Packs
 - **Dono-Mod**: Spenden-Alerts für HugoSMP mit krassen Animationen (braucht einen Key)
 
-**[SchokoMod-1.16.0.jar herunterladen](https://github.com/SchokoBubbe/DonoAlert/raw/main/SchokoMod-1.16.0.jar)**
+**[SchokoMod-1.16.1.jar herunterladen](https://github.com/SchokoBubbe/DonoAlert/raw/main/SchokoMod-1.16.1.jar)**
 
 ## Installation
 
