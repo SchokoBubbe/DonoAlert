@@ -1,7 +1,7 @@
 {
-  "version": "1.13.1",
+  "version": "1.14.0",
   "minecraft": "1.21.11",
-  "url": "https://github.com/tyraysrewart2008-oss/DonoAlert/raw/main/DonoAlert-1.13.1.jar",
-  "sha256": "391235c0524b3e171ab3a5d9d5f239ad889fcfcd190557f2957c44ea7d121155",
-  "changes": "Das gespeicherte Top-Liste-Bild zeigt jetzt die Skins (Köpfe) der Spieler."
+  "url": "https://github.com/tyraysrewart2008-oss/DonoAlert/raw/main/DonoAlert-1.14.0.jar",
+  "sha256": "0b15136ae42468df94ce8360fb28b9d061da9c4342c01e3317c67e2b7f71583a",
+  "changes": "Neue Taste U: Menü mit \"Dono Mod\" und \"Styles Mod\" (wie das Pause-Menü)."
 }
