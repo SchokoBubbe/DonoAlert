@@ -2,7 +2,7 @@
 
 Spenden-Alerts für Minecraft **1.21.11 (Fabric)**.
 
-**[DonoAlert-1.13.0.jar herunterladen](https://github.com/SchokoBubbe/DonoAlert/raw/main/DonoAlert-1.13.0.jar)**
+**[DonoAlert-1.13.1.jar herunterladen](https://github.com/SchokoBubbe/DonoAlert/raw/main/DonoAlert-1.13.1.jar)**
 
 ## Installation
 
