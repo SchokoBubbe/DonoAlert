@@ -1,7 +1,7 @@
 {
-  "version": "1.14.0",
+  "version": "1.14.1",
   "minecraft": "1.21.11",
-  "url": "https://github.com/tyraysrewart2008-oss/DonoAlert/raw/main/DonoAlert-1.14.0.jar",
-  "sha256": "0b15136ae42468df94ce8360fb28b9d061da9c4342c01e3317c67e2b7f71583a",
-  "changes": "Neue Taste U: Menü mit \"Dono Mod\" und \"Styles Mod\" (wie das Pause-Menü)."
+  "url": "https://github.com/tyraysrewart2008-oss/DonoAlert/raw/main/DonoAlert-1.14.1.jar",
+  "sha256": "373ca66c7e26b28f78c761263268b64a2873dbe3932b2f82e1cf388661b972a8",
+  "changes": "Nur noch eine Taste: U öffnet das Schoko-Mods-Menü (Schoko-Styles und Dono-Mod)."
 }
