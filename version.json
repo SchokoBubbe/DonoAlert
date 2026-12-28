@@ -1,7 +1,7 @@
 {
-  "version": "1.15.0",
+  "version": "1.15.1",
   "minecraft": "1.21.11",
-  "url": "https://github.com/tyraysrewart2008-oss/DonoAlert/raw/main/DonoAlert-1.15.0.jar",
-  "sha256": "e6f2ca6b1fcd2c78fffcddfef3238e9a49ff1a920737261dbd362288fe164687",
-  "changes": "Schokobubes-Style ist jetzt mit drin: eine Datei, ein Update, eine Taste (U) für beide Mods."
+  "url": "https://github.com/tyraysrewart2008-oss/DonoAlert/raw/main/DonoAlert-1.15.1.jar",
+  "sha256": "1a7226ea4f1355b3aed9b036eab5da3ae2b5f11bdc03919a733c9230895721e7",
+  "changes": "Klick auf den SchokoBube oben links (Dono-Menü und Styles-Menü) öffnet das Schoko-Mods-Menü."
 }
