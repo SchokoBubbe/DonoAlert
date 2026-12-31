@@ -1,5 +1,10 @@
 {
   "info": "Gesperrte DonoAlert-Keys. Von SchokoBubbe unterschrieben, Aenderungen machen die Liste ungueltig.",
-  "list": [],
-  "sig": "+hQevzqPcN+KwbDpAb8z6oc2PZpPgDPcPN4rI1OYy+82vRLv4UHR6Qp+rySlBWv8jAJpkaIbqIegfNRJzItDDg=="
+  "list": [
+    {
+      "u": "fede18624bb549b8af1cd97b69f1c6e2",
+      "n": ""
+    }
+  ],
+  "sig": "GtV2xnRXrxGeU5+9T5r+JEZ1/izE319QCJUctS29c5KJGJijYr5doXrc8qXDqVj+EitE0eaJvgJwTHezL2dnCg=="
 }
