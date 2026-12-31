@@ -2,12 +2,13 @@
 
 Die Mod von **SchokoBubbe** für Minecraft **1.21.11 (Fabric)**.
 
-**[SchokoMod-1.16.1.jar herunterladen](https://github.com/SchokoBubbe/DonoAlert/raw/main/SchokoMod-1.16.1.jar)**
+**[SchokoMod-1.17.0.jar herunterladen](https://github.com/SchokoBubbe/DonoAlert/raw/main/SchokoMod-1.17.0.jar)**
 
 ## Was kann die Schoko-Mod?
 
 - Styles für Schwerter, Gaps, Crystals, Feuer, Blöcke und Items, ganz ohne Texture Packs
 - Spenden-Alerts für HugoSMP mit krassen Animationen, Top-Spender-Liste und eigenen Sounds (mit Key)
+- Drop-Schutz: ausgewählte Items (z.B. Totem) kann man nicht aus Versehen droppen
 - Alles in einem Menü: Taste **U** oder der SchokoBube oben links
 
 ## Installation

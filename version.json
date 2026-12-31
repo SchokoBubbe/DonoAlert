@@ -1,7 +1,7 @@
 {
-  "version": "1.16.1",
+  "version": "1.17.0",
   "minecraft": "1.21.11",
-  "url": "https://github.com/tyraysrewart2008-oss/DonoAlert/raw/main/SchokoMod-1.16.1.jar",
-  "sha256": "447fac6d9653c0580f8eddb9f847cb0422bd5704f952991e034b4cd1897b2b6f",
-  "changes": "Der SchokoBube-Knopf oben links (Pause- und Titelmenü) öffnet jetzt das Schoko-Mod-Menü."
+  "url": "https://github.com/tyraysrewart2008-oss/DonoAlert/raw/main/SchokoMod-1.17.0.jar",
+  "sha256": "dc32afef81abdbc32a9b6f3f4736445b88a36a8a443d9aa99d6172ec5f5735b0",
+  "changes": "Neu: Drop-Schutz (Taste U -> Drop-Schutz). Ausgewählte Items wie das Totem werden nicht mehr gedroppt."
 }
