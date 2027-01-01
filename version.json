@@ -1,7 +1,7 @@
 {
-  "version": "1.18.0",
+  "version": "1.18.1",
   "minecraft": "1.21.11",
-  "url": "https://github.com/tyraysrewart2008-oss/DonoAlert/raw/main/SchokoMod-1.18.0.jar",
-  "sha256": "eeb2b0335a453a773613597b8dd26b9086e7767f441284be2de2d87ac760bbc3",
-  "changes": "Neu: Farben (Taste U -> Farben): Helligkeit, Kontrast, Gamma und Sättigung wie bei NVIDIA."
+  "url": "https://github.com/tyraysrewart2008-oss/DonoAlert/raw/main/SchokoMod-1.18.1.jar",
+  "sha256": "8975bcc9b810b6a8e3e4d257113a947eac903337f7c4d6ab70eeafe1b79682e3",
+  "changes": "Update-Knopf unten links im Schoko-Mod-Menü. Dono-Mod, Styles, Drop-Schutz und Farben haben eine gemeinsame Version."
 }
