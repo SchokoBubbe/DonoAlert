@@ -1,7 +1,7 @@
 {
-  "version": "1.17.0",
+  "version": "1.18.0",
   "minecraft": "1.21.11",
-  "url": "https://github.com/tyraysrewart2008-oss/DonoAlert/raw/main/SchokoMod-1.17.0.jar",
-  "sha256": "dc32afef81abdbc32a9b6f3f4736445b88a36a8a443d9aa99d6172ec5f5735b0",
-  "changes": "Neu: Drop-Schutz (Taste U -> Drop-Schutz). Ausgewählte Items wie das Totem werden nicht mehr gedroppt."
+  "url": "https://github.com/tyraysrewart2008-oss/DonoAlert/raw/main/SchokoMod-1.18.0.jar",
+  "sha256": "eeb2b0335a453a773613597b8dd26b9086e7767f441284be2de2d87ac760bbc3",
+  "changes": "Neu: Farben (Taste U -> Farben): Helligkeit, Kontrast, Gamma und Sättigung wie bei NVIDIA."
 }
