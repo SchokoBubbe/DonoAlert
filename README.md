@@ -2,7 +2,7 @@
 
 Die Mod von **SchokoBubbe** für Minecraft **1.21.11 (Fabric)**.
 
-**[SchokoMod-1.18.1.jar herunterladen](https://github.com/SchokoBubbe/DonoAlert/raw/main/SchokoMod-1.18.1.jar)**
+**[SchokoMod-1.18.2.jar herunterladen](https://github.com/SchokoBubbe/DonoAlert/raw/main/SchokoMod-1.18.2.jar)**
 
 ## Was kann die Schoko-Mod?
 

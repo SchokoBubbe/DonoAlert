@@ -1,7 +1,7 @@
 {
-  "version": "1.18.1",
+  "version": "1.18.2",
   "minecraft": "1.21.11",
-  "url": "https://github.com/tyraysrewart2008-oss/DonoAlert/raw/main/SchokoMod-1.18.1.jar",
-  "sha256": "8975bcc9b810b6a8e3e4d257113a947eac903337f7c4d6ab70eeafe1b79682e3",
-  "changes": "Update-Knopf unten links im Schoko-Mod-Menü. Dono-Mod, Styles, Drop-Schutz und Farben haben eine gemeinsame Version."
+  "url": "https://github.com/tyraysrewart2008-oss/DonoAlert/raw/main/SchokoMod-1.18.2.jar",
+  "sha256": "ad0a52350b1acd8fc2ee8d35cb4749404af42dd50c57c371096df9323d5608ba",
+  "changes": "Fix: Resource Packs werden beim Start nicht mehr rausgeworfen."
 }
